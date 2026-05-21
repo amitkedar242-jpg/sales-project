@@ -1,0 +1,121 @@
+product_id,product_name,category,price,cost,gross_margin,is_active,launch_date
+P0001,"4K Smart TV 55""",Electronics,320.33,215.03,0.3874,True,2022-08-14
+P0002,Wireless ANC Headphones,Electronics,697.9,426.49,0.4379,True,2023-10-18
+P0003,Laptop Stand Adjustable,Electronics,514.24,320.28,0.4243,True,2022-04-21
+P0004,Mechanical Keyboard RGB,Electronics,86.31,57.1,0.3333,True,2023-03-29
+P0005,USB-C Hub 7-in-1,Electronics,575.59,355.19,0.3472,True,2023-11-23
+P0006,Webcam 1080p HD,Electronics,630.25,353.2,0.4071,True,2024-03-20
+P0007,Bluetooth Speaker Portable,Electronics,773.28,502.34,0.3113,True,2022-02-05
+P0008,Smart Watch Series 5,Electronics,121.91,82.91,0.3228,True,2022-05-05
+P0009,Gaming Mouse,Electronics,188.19,122.79,0.2962,True,2024-01-06
+P0010,Noise Cancelling Earbuds,Electronics,450.04,322.01,0.3475,True,2022-05-10
+P0011,LED Desk Lamp Smart,Electronics,105.54,64.9,0.2943,True,2023-08-29
+P0012,External SSD 1TB,Electronics,264.76,179.49,0.3283,True,2022-07-16
+P0013,Running Shoes Pro,Apparel,32.72,13.49,0.4257,True,2023-07-09
+P0014,Yoga Mat Premium,Apparel,131.15,67.54,0.5152,True,2024-04-19
+P0015,Denim Jacket Classic,Apparel,141.21,66.41,0.447,True,2024-04-17
+P0016,Merino Wool Sweater,Apparel,38.9,17.91,0.5462,True,2024-05-26
+P0017,Compression Leggings,Apparel,73.72,33.32,0.5268,True,2023-06-24
+P0018,Waterproof Windbreaker,Apparel,80.02,42.78,0.4379,True,2023-04-24
+P0019,Bamboo T-Shirt 3-Pack,Apparel,64.38,34.0,0.4807,True,2022-01-01
+P0020,Ankle Socks 6-Pack,Apparel,85.65,36.69,0.4473,True,2023-03-22
+P0021,Baseball Cap Unisex,Apparel,78.34,45.31,0.6044,True,2024-01-12
+P0022,Canvas Tote Bag,Apparel,55.45,23.67,0.5796,True,2022-12-26
+P0023,Athletic Shorts,Apparel,122.56,57.65,0.4577,True,2024-05-20
+P0024,Fleece Hoodie,Apparel,74.01,39.23,0.563,True,2023-08-29
+P0025,Instant Pot 8qt,Home,210.54,139.02,0.3143,True,2023-01-08
+P0026,Air Fryer XL,Home,138.82,77.18,0.4104,True,2023-02-27
+P0027,Bamboo Cutting Board Set,Home,85.48,48.41,0.4456,True,2023-10-04
+P0028,"Cast Iron Skillet 12""",Home,63.24,43.49,0.3246,True,2022-06-21
+P0029,Robot Vacuum Lite,Home,166.49,98.03,0.349,True,2024-02-04
+P0030,Aroma Diffuser,Home,63.19,44.01,0.3089,True,2024-04-11
+P0031,Blackout Curtains Pair,Home,25.09,13.17,0.3508,True,2022-07-14
+P0032,Memory Foam Pillow,Home,184.5,105.0,0.3419,True,2022-08-23
+P0033,Dish Rack Stainless,Home,23.39,15.46,0.3756,True,2024-02-14
+P0034,Compost Bin Kitchen,Home,249.53,153.84,0.4425,True,2023-05-29
+P0035,LED String Lights,Home,38.45,21.72,0.3263,True,2023-02-18
+P0036,Shower Caddy Adjustable,Home,198.4,136.33,0.3846,True,2022-10-26
+P0037,Vitamin C Serum,Beauty,72.49,28.99,0.6263,True,2022-01-20
+P0038,SPF 50 Sunscreen,Beauty,16.78,4.97,0.5998,True,2023-11-20
+P0039,Hyaluronic Acid Moisturiser,Beauty,25.8,6.48,0.5898,True,2022-05-26
+P0040,Retinol Night Cream,Beauty,45.52,11.54,0.6446,True,2023-04-30
+P0041,Jade Face Roller,Beauty,75.41,31.54,0.6956,True,2024-05-03
+P0042,Bamboo Charcoal Masks 10pk,Beauty,45.51,18.17,0.6777,True,2022-11-05
+P0043,Rose Hip Face Oil,Beauty,33.95,14.92,0.6833,True,2022-06-25
+P0044,Collagen Eye Patches,Beauty,24.99,9.08,0.553,True,2023-03-05
+P0045,Argan Hair Oil,Beauty,50.1,18.58,0.5986,True,2022-03-07
+P0046,Vegan Lip Balm 4pk,Beauty,49.84,15.54,0.6877,True,2022-08-29
+P0047,Reusable Water Bottle,Other,25.43,15.96,0.3894,True,2022-05-22
+P0048,Foam Roller,Other,42.73,24.16,0.5924,True,2022-04-04
+P0049,Resistance Bands Set,Other,8.29,4.05,0.5253,True,2022-06-16
+P0050,Meditation Cushion,Other,11.92,7.05,0.5954,True,2023-06-24
+P0051,Desk Organiser,Other,49.3,26.64,0.3982,True,2023-08-10
+P0052,Stainless Steel Straw Set,Other,24.7,15.22,0.5747,True,2024-01-24
+P0053,Travel Packing Cubes,Other,43.86,22.38,0.4857,True,2024-02-01
+P0054,Motivational Planner 2024,Other,15.44,9.32,0.4369,True,2023-12-29
+P0055,Electronics Item 54,Electronics,669.3,377.85,0.3743,True,2022-04-17
+P0056,Apparel Item 55,Apparel,75.67,31.49,0.5283,True,2023-12-07
+P0057,Electronics Item 56,Electronics,519.47,340.55,0.3115,True,2022-01-30
+P0058,Apparel Item 57,Apparel,64.15,29.25,0.4841,True,2022-04-09
+P0059,Home Item 58,Home,143.96,90.73,0.3943,True,2024-02-12
+P0060,Home Item 59,Home,55.45,35.99,0.3738,True,2023-05-16
+P0061,Electronics Item 60,Electronics,430.48,305.07,0.422,True,2022-07-21
+P0062,Electronics Item 61,Electronics,49.24,34.56,0.3126,True,2022-02-19
+P0063,Apparel Item 62,Apparel,127.9,57.35,0.5252,True,2023-02-02
+P0064,Electronics Item 63,Electronics,196.06,117.24,0.2822,True,2022-11-21
+P0065,Home Item 64,Home,233.53,128.49,0.3843,True,2022-04-05
+P0066,Electronics Item 65,Electronics,601.2,341.86,0.4197,True,2022-04-01
+P0067,Beauty Item 66,Beauty,27.14,11.99,0.5641,True,2023-04-18
+P0068,Electronics Item 67,Electronics,192.32,121.49,0.2972,True,2022-12-25
+P0069,Apparel Item 68,Apparel,40.58,19.27,0.4698,True,2022-10-05
+P0070,Apparel Item 69,Apparel,90.35,38.92,0.5733,True,2023-07-11
+P0071,Home Item 70,Home,181.59,113.15,0.3187,True,2022-10-08
+P0072,Apparel Item 71,Apparel,83.13,37.28,0.5268,True,2023-11-20
+P0073,Other Item 72,Other,54.64,28.0,0.5992,True,2023-08-01
+P0074,Apparel Item 73,Apparel,100.49,41.68,0.4847,True,2023-01-09
+P0075,Apparel Item 74,Apparel,43.88,18.73,0.6052,True,2023-01-30
+P0076,Electronics Item 75,Electronics,375.61,209.15,0.28,True,2022-02-23
+P0077,Other Item 76,Other,37.77,19.66,0.5984,True,2023-04-14
+P0078,Electronics Item 77,Electronics,787.91,538.52,0.3335,True,2023-03-05
+P0079,Beauty Item 78,Beauty,44.81,15.05,0.6643,True,2022-05-27
+P0080,Electronics Item 79,Electronics,300.63,209.38,0.3424,True,2023-01-24
+P0081,Electronics Item 80,Electronics,653.58,460.37,0.348,True,2022-12-04
+P0082,Home Item 81,Home,186.42,103.89,0.3311,True,2022-05-29
+P0083,Apparel Item 82,Apparel,55.55,24.1,0.5353,True,2022-05-02
+P0084,Home Item 83,Home,232.03,148.46,0.4584,True,2023-11-06
+P0085,Apparel Item 84,Apparel,132.16,53.66,0.4653,True,2022-01-18
+P0086,Home Item 85,Home,165.4,114.17,0.3944,True,2023-05-12
+P0087,Apparel Item 86,Apparel,35.19,16.87,0.4642,True,2022-03-20
+P0088,Home Item 87,Home,249.39,130.98,0.4355,True,2024-02-24
+P0089,Electronics Item 88,Electronics,359.75,210.93,0.3052,True,2023-06-07
+P0090,Electronics Item 89,Electronics,467.87,332.94,0.3479,True,2022-05-13
+P0091,Apparel Item 90,Apparel,73.66,32.44,0.5724,True,2024-01-18
+P0092,Apparel Item 91,Apparel,80.86,36.35,0.4592,True,2024-03-25
+P0093,Electronics Item 92,Electronics,80.52,47.34,0.335,True,2022-05-20
+P0094,Electronics Item 93,Electronics,345.53,227.33,0.3124,True,2023-06-20
+P0095,Apparel Item 94,Apparel,18.27,9.48,0.6175,True,2023-11-18
+P0096,Home Item 95,Home,121.31,64.74,0.342,True,2023-08-04
+P0097,Electronics Item 96,Electronics,589.58,415.9,0.4057,True,2023-01-13
+P0098,Other Item 97,Other,55.97,24.22,0.555,True,2022-01-22
+P0099,Electronics Item 98,Electronics,648.32,433.16,0.3601,True,2023-05-31
+P0100,Electronics Item 99,Electronics,441.95,302.89,0.369,True,2023-02-06
+P0101,Apparel Item 100,Apparel,99.11,37.81,0.559,True,2022-01-29
+P0102,Electronics Item 101,Electronics,727.18,458.45,0.3234,True,2022-04-04
+P0103,Electronics Item 102,Electronics,636.62,391.49,0.289,True,2022-01-13
+P0104,Electronics Item 103,Electronics,536.79,325.99,0.4352,True,2023-07-14
+P0105,Beauty Item 104,Beauty,9.37,2.59,0.6799,True,2022-12-26
+P0106,Other Item 105,Other,32.97,15.58,0.576,True,2024-01-23
+P0107,Beauty Item 106,Beauty,46.27,19.1,0.6501,True,2023-12-13
+P0108,Apparel Item 107,Apparel,111.18,63.6,0.6045,True,2023-04-19
+P0109,Electronics Item 108,Electronics,329.88,228.71,0.339,True,2023-07-01
+P0110,Electronics Item 109,Electronics,259.3,142.79,0.4464,True,2023-03-05
+P0111,Home Item 110,Home,163.93,88.82,0.4603,True,2022-02-15
+P0112,Other Item 111,Other,57.2,33.95,0.4354,True,2023-09-03
+P0113,Home Item 112,Home,40.19,25.37,0.4729,True,2022-12-20
+P0114,Apparel Item 113,Apparel,92.34,45.68,0.4825,True,2023-05-27
+P0115,Apparel Item 114,Apparel,32.79,14.74,0.5362,True,2022-11-11
+P0116,Beauty Item 115,Beauty,30.25,9.35,0.6548,True,2022-07-30
+P0117,Apparel Item 116,Apparel,137.72,58.67,0.5512,True,2024-05-27
+P0118,Beauty Item 117,Beauty,30.86,10.45,0.7397,True,2022-07-03
+P0119,Electronics Item 118,Electronics,675.63,469.74,0.285,True,2023-05-11
+P0120,Beauty Item 119,Beauty,37.81,13.9,0.6386,True,2023-03-02
